@@ -86,9 +86,9 @@ function mostrarEquipos(equipo) {
     const headertabla2 = document.createElement("thead");
   headertabla2.innerHTML = ` <tr>
             <th scope="col"></th>
-            <th scope="col">CAMPEONATO GT2000</th>
+            <th scope="col">CAMPEONATO FORMULA APVA</th>
             <th scope="col"></th>
-            <th scope="col">2025</th>
+            <th scope="col">2026</th>
           </tr>
                             `
   headertabla.innerHTML = ` <tr>
@@ -106,7 +106,7 @@ function mostrarEquipos(equipo) {
   tarjetaPiloto.className += "tablaPiloto";
   tarjetaPiloto.innerHTML = `<th class="posPilotoTabla">${equipo.POS}</th>
                             <td class="nombrePilotoTabla">${equipo.PILOTO}</td>
-                            <td class="imgPilotoTabla"><img src="./assets/gt2025/${equipo.AUTO}.png" alt="${equipo.PILOTO}" style="max-height: 100%; height: 30px;"></td>
+                            <td class="imgPilotoTabla"><img src="./assets/formula2026/${equipo.AUTO}.png" alt="${equipo.PILOTO}" style="max-height: 100%; height: 30px;"></td>
                             <th class="ptsPilotoTabla">${equipo.PUNTOS} PTS</th>
                             `
   tablaCampeonatoEquipos.appendChild(tarjetaPiloto);
