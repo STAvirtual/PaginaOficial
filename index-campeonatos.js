@@ -43,7 +43,7 @@ function mostrarPilotos(piloto) {
             <th scope="col"></th>
             <th scope="col">CAMPEONATO STA</th>
             <th scope="col"></th>
-            <th scope="col">2025</th>
+            <th scope="col">2027</th>
           </tr>
                             `
   headertabla.innerHTML = ` <tr>
@@ -61,7 +61,7 @@ function mostrarPilotos(piloto) {
   tarjetaPiloto.className += "tablaPiloto queryPilotos";
   tarjetaPiloto.innerHTML = `<th class="posPilotoTabla">${piloto.POS}</th>
                             <td class="nombrePilotoTabla">${piloto.PILOTO}</td>
-                            <td ><img src="./assets/sta2026/${piloto.AUTO}.png" alt="${piloto.PILOTO}" style="max-height: 100%; height: 30px;"></td>
+                            <td ><img src="./assets/sta2027/${piloto.AUTO}.png" alt="${piloto.PILOTO}" style="max-height: 100%; height: 30px;"></td>
                             <th class="ptsPilotoTabla">${piloto.PUNTOS} PTS</th>
                             `
   tablaCampeonato.appendChild(tarjetaPiloto);

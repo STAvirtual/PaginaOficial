@@ -40,14 +40,14 @@ function mostrarPilotos(piloto) {
   headertabla.innerHTML = ` <th scope="col">#</th>
                             <th scope="col">Auto</th>
                             <th scope="col">Piloto</th>
-                            <th scope="col">Equipo</th>
+                            <th scope="col">Marca</th>
                             <th scope="col">Puntos</th>
                             `
   tarjetaPiloto.className += "tablaPiloto queryPilotos";
   tarjetaPiloto.innerHTML = `<th class="posPilotoTabla">${piloto.POS}</th>
-                            <td ><img src="./assets/sta2026/${piloto.AUTO}.png" alt="${piloto.PILOTO}" style="max-height: 100%; height: 30px;"></td>
+                            <td ><img src="./assets/sta2027/${piloto.AUTO}.png" alt="${piloto.PILOTO}" style="max-height: 100%; height: 30px;"></td>
                             <td class="nombrePilotoTabla">${piloto.PILOTO}</td>
-                            <td ><img src="./assets/sta2026/${piloto.EQUIPO}.png" alt="${piloto.PILOTO}" style="max-height: 100%; height: 30px;"></td>
+                            <td ><img src="./assets/sta2027/${piloto.EQUIPO}.png" alt="${piloto.PILOTO}" style="max-height: 100%; height: 30px;"></td>
                             <th class="ptsPilotoTabla">${piloto.PUNTOS} PTS</th>
                             `
   tablaCampeonato.appendChild(tarjetaPiloto);
@@ -66,17 +66,18 @@ function mostrarEquipos(equipo) {
     const campeonatoequiposmain = document.getElementById("campeonato-equipos-main");
     const tarjetaPiloto = document.createElement("tr");
     const headertabla = document.createElement("thead");
-  headertabla.innerHTML = ` <th scope="col">#</th>
-                            <th scope="col">Marcas</th>
-                            <th scope="col">Equipo</th>
-                            <th scope="col">Logo</th>
-                            <th scope="col">Puntos</th>
+  headertabla.innerHTML = `
+            <th scope="col">#</th>
+            <th scope="col">Auto</th>
+            <th scope="col">Piloto</th>
+            <th scope="col">Marca</th>
+            <th scope="col">Puntos</th>
                             `
   tarjetaPiloto.className += "tablaPiloto";
   tarjetaPiloto.innerHTML = `<th class="posPilotoTabla">${equipo.POS}</th>
-                            <td class="imgPilotoTabla"><img src="./assets/sta2026/${equipo.EQUIPO}.png" alt="${equipo.PILOTO}" style="max-height: 100%; height: 30px;"></td>
+                            <td class="imgPilotoTabla"><img src="./assets/sta2027/${equipo.EQUIPO}.png" alt="${equipo.PILOTO}" style="max-height: 100%; height: 30px;"></td>
                             <td class="nombrePilotoTabla">${equipo.PILOTO}</td>
-                            <td class="imgPilotoTabla"><img src="./assets/sta2026/${equipo.AUTO}.png" alt="${equipo.PILOTO}" style="max-height: 100%; height: 30px;"></td>
+                            <td class="imgPilotoTabla"><img src="./assets/sta2027/${equipo.AUTO}.png" alt="${equipo.PILOTO}" style="max-height: 100%; height: 30px;"></td>
                             <th class="ptsPilotoTabla">${equipo.PUNTOS} PTS</th>
                             `
   tablaCampeonatoEquipos.appendChild(tarjetaPiloto);
